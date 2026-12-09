@@ -1,0 +1,9 @@
+[
+  {
+    "id": "welcome-task",
+    "title": "Welcome to Taskflow",
+    "description": "Create, update, and organize your work from one simple dashboard.",
+    "status": "in-progress",
+    "createdAt": "2026-01-15T10:00:00.000Z"
+  }
+]
